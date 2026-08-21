@@ -60,7 +60,13 @@ export function SignatureFeature() {
               <span className="font-serif text-3xl">₹{signature.price.toLocaleString("en-IN")}</span>
               <div className="flex gap-4 flex-1">
                 <button 
-                  onClick={() => addToCart({...signature, scent: "Woody & Warm", rating: 5}, 1)}
+                  onClick={() => addToCart({
+                    id: signature.id,
+                    name: signature.name,
+                    price: signature.price,
+                    image: signature.image,
+                    scent: "Woody & Warm"
+                  }, 1)}
                   className="flex-1 bg-ivory text-espresso py-4 text-sm tracking-widest uppercase font-medium hover:bg-ivory/90 transition-colors"
                 >
                   Add To Cart
