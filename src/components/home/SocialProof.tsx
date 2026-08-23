@@ -25,7 +25,7 @@ export function SocialProof() {
           rel="noopener noreferrer"
           className="text-sm tracking-widest uppercase text-espresso/60 hover:text-accent transition-colors"
         >
-          @LUMIERE_CANDLES
+          @NOORANDWICK
         </a>
       </div>
       

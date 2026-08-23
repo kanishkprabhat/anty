@@ -89,7 +89,7 @@ export function Footer() {
         </div>
 
         <div className="border-t border-ivory/10 mt-16 pt-8 flex flex-col md:flex-row justify-between items-center gap-4 text-xs text-ivory/50">
-          <p>© {new Date().getFullYear()} LUMIÈRE. All rights reserved.</p>
+          <p>© {new Date().getFullYear()} NOOR&amp;WICK. All rights reserved.</p>
           <div className="flex gap-6">
             <Link href="/privacy-policy" className="hover:text-ivory transition-colors">Privacy Policy</Link>
             <Link href="/terms" className="hover:text-ivory transition-colors">Terms & Conditions</Link>

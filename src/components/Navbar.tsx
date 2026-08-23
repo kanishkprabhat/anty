@@ -101,7 +101,7 @@ export function Navbar() {
                   textColor
                 )}
               >
-                LUMIÈRE
+                NOOR&amp;WICK
               </Link>
             </div>
 
@@ -169,7 +169,7 @@ export function Navbar() {
             >
               <div className="flex justify-between items-center p-6 border-b border-taupe/20">
                 <span className="font-serif text-xl tracking-widest text-espresso">
-                  LUMIÈRE
+                  NOOR&amp;WICK
                 </span>
                 <button
                   onClick={() => setIsMobileMenuOpen(false)}

@@ -14,7 +14,7 @@ export default function AboutPage() {
       <div className="relative h-[50vh] md:h-[70vh] mb-20 w-full max-w-7xl mx-auto">
         <Image
           src="/images/hero.jpg"
-          alt="LUMIÈRE Studio"
+          alt="Noor&Wick Studio"
           fill
           className="object-cover"
         />
@@ -24,7 +24,7 @@ export default function AboutPage() {
         <div>
           <h2 className="font-serif text-3xl mb-4">The Beginning</h2>
           <p className="text-espresso/70 leading-relaxed">
-            LUMIÈRE was founded with a simple philosophy: everyday rituals should feel luxurious. 
+            Noor&amp;Wick was founded with a simple philosophy: everyday rituals should feel luxurious. 
             We noticed a gap in the market for home fragrance that combined masterful perfumery, 
             sustainable practices, and a minimalist design aesthetic that elevates any space.
           </p>

@@ -91,7 +91,7 @@ export function SignatureFeature() {
               />
             </div>
             <div className="absolute top-1/2 -translate-y-1/2 -left-12 lg:-left-24 font-serif text-[120px] lg:text-[180px] text-ivory/5 whitespace-nowrap -rotate-90 origin-center pointer-events-none z-0">
-              LUMIÈRE
+              NOOR&amp;WICK
             </div>
           </div>
         </div>

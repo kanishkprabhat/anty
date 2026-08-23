@@ -12,11 +12,11 @@ export default function ContactPage() {
         <div className="grid grid-cols-1 md:grid-cols-2 gap-12 mb-16">
           <div>
             <h3 className="font-serif text-2xl mb-4">Customer Care</h3>
-            <p className="text-espresso/70 mb-2">care@lumierecandles.com</p>
+            <p className="text-espresso/70 mb-2">care@noorandwick.com</p>
             <p className="text-espresso/70 mb-6">+91 98765 43210</p>
             
             <h3 className="font-serif text-2xl mb-4">Press & Wholesale</h3>
-            <p className="text-espresso/70">partnerships@lumierecandles.com</p>
+            <p className="text-espresso/70">partnerships@noorandwick.com</p>
           </div>
           
           <div>

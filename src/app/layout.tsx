@@ -17,7 +17,7 @@ const playfair = Playfair_Display({
 });
 
 export const metadata: Metadata = {
-  title: "LUMIÈRE | Premium Luxury Candles",
+  title: "Noor&Wick | Premium Luxury Candles",
   description: "Handcrafted candles designed to make ordinary moments feel a little more beautiful.",
 };
 

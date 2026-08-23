@@ -25,7 +25,7 @@ export function EditorialStory() {
           </p>
           <p className="text-espresso/70 leading-relaxed mb-10 max-w-md text-sm md:text-base">
             We believe that a scent has the power to transform a room into a sanctuary. 
-            LUMIÈRE combines masterful perfumery, sustainable craftsmanship, and minimalist 
+            Noor&amp;Wick combines masterful perfumery, sustainable craftsmanship, and minimalist 
             design to create objects that belong naturally in beautiful, intentional spaces. 
             Every candle is hand-poured in small batches using only the finest natural ingredients.
           </p>
